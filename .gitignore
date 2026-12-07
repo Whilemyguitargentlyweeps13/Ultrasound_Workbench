@@ -1,0 +1,14 @@
+# Project and generated data
+in_vitro/
+
+# Build outputs
+build/
+build_*/
+cmake-build-*/
+
+# Qt Creator metadata
+.qtcreator/
+
+# Working files and generated reports
+.docx_work/
+presentation_output/
